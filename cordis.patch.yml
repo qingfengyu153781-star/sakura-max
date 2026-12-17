@@ -1,0 +1,3 @@
+- insert:
+    - id: sakura-max
+      name: '@local/sakura-max'

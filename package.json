@@ -1,0 +1,36 @@
+{
+  "name": "@local/sakura-max",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": "github:qingfengyu153781-star/sakura-max",
+  "description": "樱霞室内 3ds Max 建模与审图",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "engine/*.py",
+    "test_preflight.py",
+    "assets",
+    "examples",
+    "skills",
+    "README.md",
+    "smoke.mjs"
+  ],
+  "scripts": {
+    "test": "node smoke.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,445 @@
+{
+  "version": 1,
+  "title": "晴川小居",
+  "units": "mm",
+  "wall_mm": 120,
+  "rooms": [
+    {
+      "id": "study",
+      "name": "书房",
+      "box": [
+        0,
+        0,
+        5100,
+        4200
+      ],
+      "height": 2850,
+      "floor": "浅木地板",
+      "ceiling": "平顶",
+      "lights": [
+        [
+          1350,
+          1300,
+          100
+        ],
+        [
+          3750,
+          1300,
+          100
+        ],
+        [
+          1350,
+          2950,
+          100
+        ],
+        [
+          3750,
+          2950,
+          100
+        ]
+      ],
+      "views": {
+        "N": "E-601",
+        "E": "E-602",
+        "S": "E-603",
+        "W": "E-604"
+      },
+      "openings": [
+        {
+          "id": "entry",
+          "wall": "S",
+          "kind": "swing",
+          "u": [
+            3500,
+            4400
+          ],
+          "z": [
+            0,
+            2100
+          ],
+          "hinge": "right",
+          "swing": "in"
+        },
+        {
+          "id": "passA",
+          "wall": "E",
+          "kind": "swing",
+          "u": [
+            2650,
+            3550
+          ],
+          "z": [
+            0,
+            2100
+          ],
+          "hinge": "left",
+          "swing": "out",
+          "pair": "hall"
+        },
+        {
+          "id": "studyWin",
+          "wall": "W",
+          "kind": "window",
+          "u": [
+            1700,
+            3500
+          ],
+          "z": [
+            900,
+            2400
+          ]
+        }
+      ],
+      "clear": [
+        {
+          "id": "walk",
+          "box": [
+            1600,
+            650,
+            5100,
+            1550
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "desk",
+          "kind": "desk",
+          "box": [
+            750,
+            3500,
+            2250,
+            4200
+          ],
+          "z": [
+            0,
+            750
+          ],
+          "front": "S",
+          "basis": "proposal",
+          "props": [
+            {
+              "asset": "lamp",
+              "center": [
+                1250,
+                420
+              ],
+              "depth": 190
+            }
+          ]
+        },
+        {
+          "id": "seat",
+          "kind": "chair",
+          "box": [
+            1250,
+            2800,
+            1750,
+            3350
+          ],
+          "z": [
+            0,
+            860
+          ],
+          "front": "N",
+          "basis": "proposal"
+        },
+        {
+          "id": "books",
+          "kind": "shelf",
+          "box": [
+            750,
+            3940,
+            2250,
+            4200
+          ],
+          "z": [
+            1420,
+            2050
+          ],
+          "front": "S",
+          "basis": "proposal",
+          "props": [
+            {
+              "asset": "vase",
+              "center": [
+                1120,
+                130
+              ],
+              "depth": 215
+            }
+          ]
+        },
+        {
+          "id": "sofa",
+          "kind": "sofa",
+          "box": [
+            4250,
+            1910,
+            5100,
+            3970
+          ],
+          "z": [
+            0,
+            780
+          ],
+          "front": "W",
+          "basis": "proposal"
+        },
+        {
+          "id": "table",
+          "kind": "tea",
+          "box": [
+            3140,
+            2400,
+            3800,
+            3450
+          ],
+          "z": [
+            0,
+            400
+          ],
+          "front": "W",
+          "basis": "proposal",
+          "props": [
+            {
+              "asset": "cup",
+              "center": [
+                312,
+                510
+              ],
+              "depth": 170
+            }
+          ]
+        },
+        {
+          "id": "fern",
+          "kind": "plant",
+          "box": [
+            50,
+            3680,
+            530,
+            4160
+          ],
+          "z": [
+            0,
+            820
+          ],
+          "front": "S",
+          "basis": "proposal"
+        },
+        {
+          "id": "library",
+          "kind": "shelf",
+          "box": [
+            2180,
+            0,
+            4550,
+            320
+          ],
+          "z": [
+            0,
+            2000
+          ],
+          "front": "N",
+          "basis": "proposal"
+        }
+      ],
+      "skirting": 80
+    },
+    {
+      "id": "suite",
+      "name": "卧室",
+      "box": [
+        5220,
+        0,
+        10020,
+        4200
+      ],
+      "height": 2850,
+      "floor": "浅木地板",
+      "ceiling": "平顶",
+      "lights": [
+        [
+          1200,
+          1700,
+          95
+        ],
+        [
+          3600,
+          1700,
+          95
+        ]
+      ],
+      "views": {
+        "N": "E-605",
+        "E": "E-606",
+        "S": "E-607",
+        "W": "E-608"
+      },
+      "openings": [
+        {
+          "id": "passB",
+          "wall": "W",
+          "kind": "swing",
+          "u": [
+            650,
+            1550
+          ],
+          "z": [
+            0,
+            2100
+          ],
+          "hinge": "right",
+          "swing": "in",
+          "pair": "hall"
+        },
+        {
+          "id": "suiteWin",
+          "wall": "E",
+          "kind": "window",
+          "u": [
+            580,
+            2380
+          ],
+          "z": [
+            900,
+            2350
+          ]
+        }
+      ],
+      "clear": [
+        {
+          "id": "path",
+          "box": [
+            950,
+            650,
+            3900,
+            1550
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "bed",
+          "kind": "bed",
+          "box": [
+            1500,
+            2200,
+            3300,
+            4200
+          ],
+          "z": [
+            0,
+            851.29973
+          ],
+          "front": "S",
+          "basis": "proposal",
+          "asset": "bed",
+          "soft_overhang": 105
+        },
+        {
+          "id": "left",
+          "kind": "nightstand",
+          "box": [
+            950,
+            3790,
+            1450,
+            4200
+          ],
+          "z": [
+            0,
+            510
+          ],
+          "front": "S",
+          "basis": "proposal",
+          "props": [
+            {
+              "asset": "lamp",
+              "center": [
+                250,
+                210
+              ],
+              "depth": 190
+            }
+          ]
+        },
+        {
+          "id": "right",
+          "kind": "nightstand",
+          "box": [
+            3350,
+            3790,
+            3850,
+            4200
+          ],
+          "z": [
+            0,
+            510
+          ],
+          "front": "S",
+          "basis": "proposal",
+          "props": [
+            {
+              "asset": "lamp",
+              "center": [
+                250,
+                210
+              ],
+              "depth": 190
+            }
+          ]
+        },
+        {
+          "id": "closet",
+          "kind": "wardrobe",
+          "box": [
+            0,
+            2100,
+            600,
+            4050
+          ],
+          "z": [
+            0,
+            2300
+          ],
+          "front": "E",
+          "basis": "proposal"
+        },
+        {
+          "id": "bench",
+          "kind": "bench",
+          "box": [
+            2100,
+            1650,
+            2700,
+            2050
+          ],
+          "z": [
+            0,
+            440
+          ],
+          "front": "S",
+          "basis": "proposal"
+        },
+        {
+          "id": "mirror",
+          "kind": "mirror",
+          "box": [
+            3900,
+            0,
+            4600,
+            40
+          ],
+          "z": [
+            400,
+            2150
+          ],
+          "front": "N",
+          "basis": "proposal"
+        }
+      ],
+      "skirting": 80
+    }
+  ]
+}
